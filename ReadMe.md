@@ -3,6 +3,7 @@
 ![Profile views](https://komarev.com/ghpvc/?username=henjilab&color=blueviolet&style=plastic)
 
 **Field Support Technician transitioning to Backend Development (Java)**
+
 *Técnico de suporte de campo em transição para desenvolvimento backend (Java)*
 
 📍 Cuiabá, Brazil (UTC−4) · Open to remote roles in Brazil and internationally
