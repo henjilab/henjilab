@@ -3,7 +3,6 @@
 ![Profile views](https://komarev.com/ghpvc/?username=henjilab&color=blueviolet&style=plastic)
 
 **Field Support Technician transitioning to Backend Development (Java)**
-
 *Técnico de suporte de campo em transição para desenvolvimento backend (Java)*
 
 📍 Cuiabá, Brazil (UTC−4) · Open to remote roles in Brazil and internationally
@@ -15,7 +14,7 @@ I work with IT infrastructure in the field — Windows Server, Active Directory,
 ## About me
 
 - 👀 **Interests:** Java, Spring Boot, REST APIs, SQL, Python, and AI.
-- 🌱 **Currently learning:** Backend Java in depth — validation, PostgreSQL, Swagger/OpenAPI and automated tests are next.
+- 🌱 **Currently learning:** Backend Java in depth — PostgreSQL, Swagger/OpenAPI and automated tests are next.
 - 🎓 **Education:** Systems Analysis and Development (ADS) at Uniasselvi, expected graduation in 2027.
 - 💼 **Looking for:** my first opportunity as a **Junior Backend Developer (Java)**, or in **Data**.
 - 🌎 **Languages:** Portuguese (native) · English (intermediate) · Spanish (basic).
@@ -23,11 +22,11 @@ I work with IT infrastructure in the field — Windows Server, Active Directory,
 
 ## 🚀 Featured project
 
-### [ativos-estudo](https://github.com/henjilab/ativos-estudo)
+### [asset-manager](https://github.com/henjilab/asset-manager)
 REST API for IT asset control built with **Java 25, Spring Boot, Spring Data JPA, H2 and Lombok**.
-Full CRUD with partial updates (PATCH), tested with Bruno — no frontend needed.
+Layered architecture (controller → service → repository), DTOs, Bean Validation, global error handling and full CRUD with partial updates (PATCH), tested with Bruno — no frontend needed.
 
-*API REST de controle de ativos de TI com Java e Spring Boot: CRUD completo com atualização parcial (PATCH).*
+*API REST de controle de ativos de TI com Java e Spring Boot: arquitetura em camadas, DTOs, validação, tratamento de erros e CRUD completo com atualização parcial (PATCH).*
 
 ## 💻 Tech stack
 
