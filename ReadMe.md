@@ -34,5 +34,7 @@ Layered architecture (controller → service → repository), DTOs, Bean Validat
 ![My Skills](https://skillicons.dev/icons?i=java,spring,mysql,python,git,github,vscode,idea)
 
 **Backend:** Java · Spring Boot · REST APIs · JPA/Hibernate · SQL · Python
+
 **Infrastructure:** Windows Server · Active Directory · MikroTik RouterOS · Aruba switches · VLANs · TCP/IP · DHCP · DNS
+
 **Tools:** Git · GitHub · Docker · PostgreSQL · IntelliJ IDEA · VS Code · Bruno
