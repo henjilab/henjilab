@@ -14,7 +14,7 @@ I work with IT infrastructure in the field — Windows Server, Active Directory,
 ## About me
 
 - 👀 **Interests:** Java, Spring Boot, REST APIs, SQL, Python, and AI.
-- 🌱 **Currently learning:** Backend Java in depth — PostgreSQL, Swagger/OpenAPI and automated tests are next.
+- 🌱 **Currently learning:** Backend Java in depth — PostgreSQL with Docker, Swagger/OpenAPI and automated tests (JUnit/Mockito).
 - 🎓 **Education:** Systems Analysis and Development (ADS) at Uniasselvi, expected graduation in 2027.
 - 💼 **Looking for:** my first opportunity as a **Junior Backend Developer (Java)**, or in **Data**.
 - 🌎 **Languages:** Portuguese (native) · English (intermediate) · Spanish (basic).
@@ -23,10 +23,11 @@ I work with IT infrastructure in the field — Windows Server, Active Directory,
 ## 🚀 Featured project
 
 ### [asset-manager](https://github.com/henjilab/asset-manager)
-REST API for IT asset control built with **Java 25, Spring Boot, Spring Data JPA, H2 and Lombok**.
-Layered architecture (controller → service → repository), DTOs, Bean Validation, global error handling and full CRUD with partial updates (PATCH), tested with Bruno — no frontend needed.
+REST API for IT asset control built with **Java 25, Spring Boot, Spring Data JPA, PostgreSQL (Docker Compose) and Lombok**.
 
-*API REST de controle de ativos de TI com Java e Spring Boot: arquitetura em camadas, DTOs, validação, tratamento de erros e CRUD completo com atualização parcial (PATCH).*
+Layered architecture (controller → service → repository), DTOs, Bean Validation, global error handling (400/404/409), full CRUD with partial updates (PATCH), Swagger/OpenAPI documentation and unit tests with JUnit/Mockito.
+
+*API REST de controle de ativos de TI com Java e Spring Boot: arquitetura em camadas, DTOs, validação, tratamento de erros, PostgreSQL com Docker, documentação Swagger e testes unitários.*
 
 ## 💻 Tech stack
 
@@ -34,4 +35,4 @@ Layered architecture (controller → service → repository), DTOs, Bean Validat
 
 **Backend:** Java · Spring Boot · REST APIs · JPA/Hibernate · SQL · Python
 **Infrastructure:** Windows Server · Active Directory · MikroTik RouterOS · Aruba switches · VLANs · TCP/IP · DHCP · DNS
-**Tools:** Git · GitHub · IntelliJ IDEA · VS Code · Bruno
+**Tools:** Git · GitHub · Docker · PostgreSQL · IntelliJ IDEA · VS Code · Bruno
